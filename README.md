@@ -23,9 +23,6 @@ IN7 Guide is a lightweight Android application built with Flutter, designed to p
 
 | Property | Details |
 |---|---|
-| Application Name | IN7 Guide |
-| Package Name | `com.in7guide.app` |
-| Version | 1.0.0 |
 | Platform | Android |
 | Framework | Flutter |
 | License | MIT |
